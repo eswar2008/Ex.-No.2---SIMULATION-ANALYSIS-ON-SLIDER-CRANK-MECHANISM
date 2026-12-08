@@ -55,8 +55,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
-<img width="978" height="442" alt="WhatsApp Image 2026-12-08 at 14 11 18 (2)" src="https://github.com/user-attachments/assets/f1e2a289-9498-4985-9639-5dc525256231" />
-<img width="978" height="442" alt="WhatsApp Image 2026-12-08 at 14 11 18 (2)" src="https://github.com/user-attachments/assets/7b7b1328-d2c0-4faf-aaab-f40b2a6e5b9e" />
+
 <img width="1037" height="772" alt="WhatsApp Image 2026-12-08 at 14 14 07" src="https://github.com/user-attachments/assets/bf2575fb-1337-4a3f-af79-7e9a902eebde" />
 <img width="1126" height="800" alt="WhatsApp Image 2026-12-08 at 14 14 07 (1)" src="https://github.com/user-attachments/assets/c79d4b36-5a23-4957-b987-f28cf01d344a" />
 
