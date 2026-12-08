@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 8/12/26
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -16,17 +16,28 @@
 ###   ●	Mini Drafter.
 ###   ●	Geometry instruments.
 
-## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+## PROCEDURE:1. Open the Velocity Analysis of Slider Crank Mechanism simulation.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
+2. Click on the Variables option to enter the required values.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
+3. Set the crank radius (r) to 40 mm.
 
+4. Set the connecting rod length (l) to 100 mm.
+
+5. Set the crank angle (θ) to 70°.
+
+6. Set the angular velocity of the crank (ω₂) to 1 rad/s.
+
+7. Click the Play button to run the simulation.
+
+8. Observe the movement of the crank, connecting rod and slider.
+
+9. Click the Rotate option to change the crank position and observe the corresponding velocity diagram.
+
+10. Observe the velocity vectors and note the velocity values of the connecting rod and slider.
+
+11. Record the calculated velocities from the simulation.
+    
 
 ## Velocity diagram
 ###  Scale: 10 m/s = 100 mm (say) 
@@ -44,10 +55,14 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
+<img width="978" height="442" alt="WhatsApp Image 2026-12-08 at 14 11 18 (2)" src="https://github.com/user-attachments/assets/f1e2a289-9498-4985-9639-5dc525256231" />
+<img width="978" height="442" alt="WhatsApp Image 2026-12-08 at 14 11 18 (2)" src="https://github.com/user-attachments/assets/7b7b1328-d2c0-4faf-aaab-f40b2a6e5b9e" />
+<img width="1037" height="772" alt="WhatsApp Image 2026-12-08 at 14 14 07" src="https://github.com/user-attachments/assets/bf2575fb-1337-4a3f-af79-7e9a902eebde" />
+<img width="1126" height="800" alt="WhatsApp Image 2026-12-08 at 14 14 07 (1)" src="https://github.com/user-attachments/assets/c79d4b36-5a23-4957-b987-f28cf01d344a" />
 
 
-### Name:
-### Register Number: 
+### Name: ESWAR M
+### Register Number: 26007883
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
